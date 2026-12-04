@@ -14,7 +14,15 @@ export class PricingComponent {
   plans = [
     {
       name: 'Lavagem completa carro pequeno',
-      price: 'R$ 75,00',
+      price: 'R$ 70,00',
+      featured: false,
+      precoFixo: true,
+      items: ['Lavagem externa detalhada', 'Limpeza dos pásticos internos', 'Limpeza dos vidros',
+        'Aspiração', 'Pretinho nos pneus']
+    },
+    {
+      name: 'Lavagem completa carro SUV',
+      price: 'R$ 80,00',
       featured: false,
       precoFixo: true,
       items: ['Lavagem externa detalhada', 'Limpeza dos pásticos internos', 'Limpeza dos vidros',
@@ -22,25 +30,19 @@ export class PricingComponent {
     },
     {
       name: 'Polimento',
-      price: 'R$ 350,00',
+      price: 'R$ 400,00',
       featured: false,
       precoFixo: false,
-      items: ['Limpeza externa detalhada', 'Limpeza interna simples', 'Descontaminação de pintura',
-        'Remoção de até 80% dos riscos', 'Aplicação de cera em pasta']
-    },
-    {
-      name: 'Revitalização de farol',
-      price: 'R$ 250,00',
-      featured: false,
-      precoFixo: false,
-      items: ['Polimento do farol', 'Remoção de amarelado', 'Aplicação de vitrificador', 'Garantia de 1 ano']
+      items: ['Limpeza externa detalhada',  'Descontaminação de pintura',
+        'Remoção de até 80% dos riscos']
     },
     {
       name: 'Restauração de farol',
-      price: 'R$ 350,00',
+      price: 'R$ 150,00',
       featured: false,
       precoFixo: false,
-      items: ['Polimento do farol', 'Remoção do amarelado', 'Aplicação de proteção definitiva de alta qualidade', 'Garantia de 2 anos']
+      items: ['Polimento do farol', 'Remoção de amarelado', 'Aplicação de polímero de proteção', 
+        'Garantia de 1 ano']
     },
     {
       name: 'Cristalização de vidros',
@@ -51,9 +53,9 @@ export class PricingComponent {
     },
     {
       name: 'Limpeza dos bancos',
-      price: 'R$ 250,00',
+      price: 'R$ 180,00',
       featured: false,
-      precoFixo: true,
+      precoFixo: false,
       items: ['Limpeza dos bancos', 'Aspiração completa']
     },
   ];
