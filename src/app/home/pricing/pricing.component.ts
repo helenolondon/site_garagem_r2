@@ -14,7 +14,7 @@ export class PricingComponent {
   plans = [
     {
       name: 'Lavagem completa carro pequeno',
-      price: 'R$ 70,00',
+      price: 'R$ 75,00',
       featured: false,
       precoFixo: true,
       items: ['Lavagem externa detalhada', 'Limpeza dos pásticos internos', 'Limpeza dos vidros',
