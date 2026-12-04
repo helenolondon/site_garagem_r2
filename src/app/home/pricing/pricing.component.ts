@@ -21,8 +21,8 @@ export class PricingComponent {
         'Aspiração', 'Pretinho nos pneus']
     },
     {
-      name: 'Lavagem completa carro SUV',
-      price: 'R$ 80,00',
+      name: 'Lavagem completa SUV',
+      price: 'R$ 90,00',
       featured: false,
       precoFixo: true,
       items: ['Lavagem externa detalhada', 'Limpeza dos pásticos internos', 'Limpeza dos vidros',
@@ -38,9 +38,9 @@ export class PricingComponent {
     },
     {
       name: 'Restauração de farol',
-      price: 'R$ 150,00',
+      price: 'R$ 180,00',
       featured: false,
-      precoFixo: false,
+      precoFixo: true,
       items: ['Polimento do farol', 'Remoção de amarelado', 'Aplicação de polímero de proteção', 
         'Garantia de 1 ano']
     },
