@@ -29,20 +29,27 @@ export class PricingComponent {
         'Aspiração', 'Pretinho nos pneus']
     },
     {
+      name: 'Restauração de farol',
+      price: 'R$ 180,00',
+      featured: true,
+      precoFixo: true,
+      items: ['Polimento do farol', 'Remoção de amarelado', 'Aplicação de polímero de proteção', 
+        'Garantia de 1 ano']
+    },
+    {
       name: 'Polimento',
       price: 'R$ 400,00',
       featured: false,
       precoFixo: false,
       items: ['Limpeza externa detalhada',  'Descontaminação de pintura',
-        'Remoção de até 80% dos riscos']
+        'Restauração de brilho e remoção de até 80% dos riscos']
     },
     {
-      name: 'Restauração de farol',
-      price: 'R$ 180,00',
-      featured: false,
-      precoFixo: true,
-      items: ['Polimento do farol', 'Remoção de amarelado', 'Aplicação de polímero de proteção', 
-        'Garantia de 1 ano']
+      name: 'Higienização dos bancos',
+      price: 'R$ 250,00',
+      featured: true,
+      precoFixo: false,
+      items: ['Higienização dos bancos e enconstos de cabeça', 'Aspiração completa']
     },
     {
       name: 'Cristalização de vidros',
@@ -50,13 +57,6 @@ export class PricingComponent {
       featured: false,
       precoFixo: true,
       items: ['Descontaminação dos vidros', 'Aplicação de cristalizador']
-    },
-    {
-      name: 'Limpeza dos bancos',
-      price: 'R$ 180,00',
-      featured: false,
-      precoFixo: false,
-      items: ['Limpeza dos bancos', 'Aspiração completa']
     },
   ];
 
