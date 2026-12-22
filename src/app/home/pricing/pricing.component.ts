@@ -65,6 +65,14 @@ export class PricingComponent {
       precoFixo: true,
       items: ['Limpeza dos plásticos', 'Aplicação de vitrificador']
     },
+   {
+      name: 'Vitrificação de pintura',
+      price: 'R$ 1.200,00',
+      featured: false,
+      precoFixo: false,
+      items: ['Limpeza externa detalhada', 'Descontaminação da pintura', 'Polimento detalhado/Correção de pintura', 
+        'Aplicação de vitrificador 9H', 'Proteção de até 36 meses']
+    },
 
   ];
 
