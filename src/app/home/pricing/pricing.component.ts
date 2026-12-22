@@ -42,7 +42,7 @@ export class PricingComponent {
       featured: false,
       precoFixo: false,
       items: ['Limpeza externa detalhada',  'Descontaminação de pintura',
-        'Restauração de brilho e remoção de até 80% dos riscos']
+        'Restauração de brilho e remoção de até 80% dos riscos','Proteção de até 6 com selante']
     },
     {
       name: 'Higienização dos bancos',
@@ -58,6 +58,14 @@ export class PricingComponent {
       precoFixo: true,
       items: ['Descontaminação dos vidros', 'Aplicação de cristalizador']
     },
+   {
+      name: 'Restauração de plásticos',
+      price: 'R$ 150,00',
+      featured: false,
+      precoFixo: true,
+      items: ['Limpeza dos plásticos', 'Aplicação de vitrificador']
+    },
+
   ];
 
   constructor(private gaService: GoogleAnalyticsService) {}
