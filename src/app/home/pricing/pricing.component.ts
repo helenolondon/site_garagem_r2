@@ -42,7 +42,7 @@ export class PricingComponent {
       featured: false,
       precoFixo: false,
       items: ['Limpeza externa detalhada',  'Descontaminação de pintura',
-        'Restauração de brilho e remoção de até 80% dos riscos','Proteção de até 6 com selante']
+        'Restauração de brilho e remoção de até 60% dos riscos','Proteção de até 6 com selante']
     },
     {
       name: 'Higienização dos bancos',
